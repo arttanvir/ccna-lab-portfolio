@@ -1,0 +1,9 @@
+-In the lab as sw2 is replaced with multilayer switch2, its no longer necessary to have subinterfaces connected to router 1, so we can just remove the subinterfaces from R1s g0/0 and just configure the ip address for this interface 
+- to configure SW2 
+- remove switch port for g1/0/2 #no switchport
+- eneble ip routing #ip routing
+- make g1/0/2 as router interface with ip address  #ip route 0.0.0.0 0.0.0.0 10.0.0.194
+- add all the Vlans with gateways 
+- #int vlan 10
+- #ip address 10.0.0.62 255.255.255.192
+- so on
